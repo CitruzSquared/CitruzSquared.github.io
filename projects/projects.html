@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="Charlie Kim" />
+    <meta property="og:description" content="Charlie's Homepage" />
+    <link href="https://fonts.cdnfonts.com/css/sofia-pro?styles=17630, 17626" rel="stylesheet">
+    <title>Charlie | Shiru</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        #minor {
+            scroll-margin-top: 100px;
+        }
+
+        @media screen and (max-width: 800px) {
+            .index-box {
+                display: none !important;
+            }
+
+            .projects-list {
+                padding-left: 0 !important;
+            }
+        }
+    </style>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+
+<body style="background-color:#000000; color:#ffffff;">
+
+    <div class="navbar">
+        <div class="navbar-content" style="justify-content: space-between; align-items: center;">
+            <img class="clickable" onclick="window.location.href = '../index.html#home'" src="../assets/icon_white.png"
+                style="height:1.1em; vertical-align: text-bottom;">
+
+            <img class="clickable" onclick="hamburger_menu_on()" src="../assets/hamburger_white.png"
+                style="height:1.1em; vertical-align: text-bottom;">
+        </div>
+    </div>
+
+    <div class="hamburger-menu menu-transition" style="flex-direction: column;">
+        <div class="hover-dark"
+            style="height:30px; display: flex; justify-content: flex-end; padding-top: 10px; padding-bottom: 10px;  padding-left: 15%; padding-right: 15%; align-items: center;">
+            <img class="clickable" onclick="hamburger_menu_off()" src="../assets/close_white.png"
+                style="height:1.1em; vertical-align: text-center;">
+        </div>
+        <a class="hover-dark about-box"
+            style="flex: 1; display: flex; padding-top: 20px; padding-bottom: 10px; padding-left: 15%; padding-right: 15%;"
+            href="../index.html#about">
+            <b style=" font-size: 20pt;">ABOUT</b>
+        </a>
+        <a class="hover-dark projects-box"
+            style="flex: 1; display: flex; padding-top: 20px; padding-bottom: 10px; padding-left: 15%; padding-right: 15%;"
+            href="#home" onclick="hamburger_menu_off()">
+            <b style=" font-size: 20pt;">PROJECTS</b>
+        </a>
+        <a class="hover-dark other-box"
+            style="flex: 1; display: flex; padding-top: 20px; padding-bottom: 10px; padding-left: 15%; padding-right: 15%;"
+            href="../miscellany/miscellany.html">
+            <b style="font-size: 20pt;">MISCELLANY</b>
+        </a>
+        <div class="hover-dark contact-box"
+            style="flex: 1; display: flex; padding-top: 20px; padding-bottom: 10px; padding-left: 15%; padding-right: 15%;">
+            <div style="flex: 1;">
+                <b style="font-size: 20pt;">CONTACT</b>
+            </div>
+            <div style="flex: 1; display: flex; justify-content: right; align-items: center;">
+                <div class="clickable" onclick="discordcopy()"
+                    style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                    <img src="../assets/discord-logo.png" style="width:20%; border-radius: 10px; ">
+                    <span style="display:block; margin-top:10px; text-align: center;"> <b>Discord</b> citruz2 </span>
+                </div>
+                <div class="clickable" onclick="emailcopy()"
+                    style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                    <img src="../assets/email-logo.png" style="width:20%; border-radius: 10px; ">
+                    <span style="display:block; margin-top:10px; text-align: center;"> <b>Gmail</b> nckim73 </span>
+                </div>
+            </div>
+        </div>
+        <div
+            style="display:flex; padding-top: 10px; padding-bottom: 10px; padding-left: 15%; padding-right: 15%; height: 30px; align-items: center;">
+            Made by me using p5.js
+        </div>
+    </div>
+
+    <div class="full-slide main" id="home">
+        <div class=" bordered" style=" border-style: none none solid none;">
+            <h1>PERSONAL PROJECTS</h1>
+        </div>
+        <div class="bordered" style=" border-style: none none solid none; display: flex;">
+            <div class="bordered index-box"
+                style="width: 40%; padding-bottom: 20px;  border-style: none solid none none; padding-right: 20px;">
+                <div style=" top: 50px; position: sticky;">
+                    <h2 style="padding-top: 15px;"> Index </h2>
+                    <p><a class="hoverable" href="#home"> Major Projects </a></p>
+                    <p><a class="hoverable" href="#minor"> Minor Projects</a></p>
+                </div>
+            </div>
+            <div class="projects-list" style="padding-left: 20px; padding-bottom: 20px; ">
+                <h2 style="padding-top: 15px;"> 2026 </h2>
+                <div class="thumbnail-boxbox bottom-dotted">
+                    <div class="thumbnail-box clickable"
+                        onclick="window.location.href = 'descs/ray_tracer/ray_tracer.html'">
+                        <img class="thumbnail" src="assets/ray_tracer.png">
+                        <div class="thumbnail-description">
+                            <p><b> FPGA Real Time Ray Tracer</b></p>
+                            <p>🥈 <i>2nd place in the ECE385 class of Fall 2026.</i></p>
+                            <p> A ray-tracing engine built to run on the Spartan 7 FPGA on the Urbana Board using
+                                SystemVerilog. Capable of rendering at up to 325 FPS. Supports recursive reflections and
+                                physically accurate refractions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="thumbnail-boxbox bottom-dotted">
+                    <div class="thumbnail-box clickable"
+                        onclick="openInNewTab('https://citruzsquared.github.io/8bit-computer/')">
+                        <img class="thumbnail" src="assets/8bit_computer.png">
+                        <div class="thumbnail-description">
+                            <p><b> Online 8-bit Computer</b></p>
+                            <p> A simple programmable 8-bit computer based on a custom reduced version of the LC-3 ISA.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <h2 style="padding-top: 15px;" id="minor"> Minor / Hobby Projects </h2>
+                <div class="thumbnail-boxbox bottom-dotted">
+                    <div class="thumbnail-box clickable"
+                        onclick="openInNewTab('https://citruzsquared.github.io/typing-speed/')">
+                        <img class="thumbnail" src="assets/typing_speed.png">
+                        <div class="thumbnail-description">
+                            <p><b> Typing Speed</b></p>
+                            <p> An online typing speed measurement tool. Measures both actual WPM and CPM.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="thumbnail-boxbox bottom-dotted">
+                    <div class="thumbnail-box clickable"
+                        onclick="openInNewTab('https://citruzsquared.github.io/Gravsim/')">
+                        <img class="thumbnail" src="assets/gravsim.png">
+                        <div class="thumbnail-description">
+                            <p><b> Gravsim</b></p>
+                            <p> An online two-dimensional Newtonian gravity simulator.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="thumbnail-boxbox bottom-dotted">
+                    <div class="thumbnail-box clickable"
+                        onclick="openInNewTab('https://citruzsquared.github.io/globetomap/')">
+                        <img class="thumbnail" src="assets/globe_to_map.png">
+                        <div class="thumbnail-description">
+                            <p><b> Globe to Map</b></p>
+                            <p> A website for people to draw on a globe and convert it to a 2D map, showing
+                                the effects of polar distortion on an equirectangular projection.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="thumbnail-boxbox bottom-dotted">
+                    <div class="thumbnail-box clickable"
+                        onclick="openInNewTab('https://citruzsquared.github.io/stargenerator/')">
+                        <img class="thumbnail" src="assets/star_generator.png">
+                        <div class="thumbnail-description">
+                            <p><b> Star Generator</b></p>
+                            <p> A website that randomly generates realistic random star distributions
+                                for worldbuilders who want to create their own night skies.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="thumbnail-boxbox bottom-dotted">
+                    <div class="thumbnail-box clickable"
+                        onclick="openInNewTab('https://citruzsquared.github.io/sun-calculator/')">
+                        <img class="thumbnail" src="assets/sun_calculator.png">
+                        <div class="thumbnail-description">
+                            <p><b> Sun Calculator</b></p>
+                            <p> A website that generates accurate Solar charts from fully custom parameters.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="thumbnail-boxbox bottom-dotted">
+                    <div class="thumbnail-box clickable"
+                        onclick="openInNewTab('https://citruzsquared.github.io/noisemap/')">
+                        <img class="thumbnail" src="assets/map_generator.png">
+                        <div class="thumbnail-description">
+                            <p><b> Map Generator</b></p>
+                            <p> A website that randomly generates a global map using Perlin noise.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="thumbnail-boxbox bottom-dotted">
+                    <div class="thumbnail-box clickable"
+                        onclick="openInNewTab('https://citruzsquared.github.io/Celestial/')">
+                        <img class="thumbnail" src="assets/celestial.png">
+                        <div class="thumbnail-description">
+                            <p><b> Celestial</b></p>
+                            <p> An online planetarium app made for my personal worldbuilding project.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="thumbnail-boxbox">
+                    <div class="thumbnail-box clickable"
+                        onclick="openInNewTab('https://citruzsquared.github.io/celestial-calculator/')">
+                        <img class="thumbnail" src="assets/celestial_calculator.png">
+                        <div class="thumbnail-description">
+                            <p><b> Celestial Calculator</b></p>
+                            <p> A website for worldbuilders that automatically computes lengths of seasons and the
+                                periods of eclipses, amongst other things.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="various.js"></script>
+</body>
+
+</html>

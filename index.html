@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="Charlie Kim" />
+    <meta property="og:description" content="Charlie's Homepage" />
+    <link href="https://fonts.cdnfonts.com/css/sofia-pro?styles=17630, 17626" rel="stylesheet">
+    <title>Charlie | Shiru</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        @media screen and (max-width: 800px) {
+            b.title {
+                font-size: 60pt !important;
+            }
+
+            .about-container {
+                flex-direction: column !important;
+            }
+
+            .actual-about-container {
+                padding-right: 0 !important;
+            }
+
+            .featured-container {
+                padding-left: 0 !important;
+                border-style: solid none none none !important;
+            }
+        }
+    </style>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+
+<body style="background-color:#000000; color:#ffffff;">
+
+    <main>
+        <script src=" p5.js">
+        </script>
+        <!-- <script src="../addons/p5.sound.js"></script> -->
+        <script src="sketch.js"></script>
+    </main>
+
+    <div class="navbar navbar-transition">
+        <div class="navbar-content" style="justify-content: space-between; align-items: center;">
+            <img class="clickable" onclick="window.location.href = '#home'" src="assets/icon_white.png"
+                style="height:1.1em; vertical-align: text-bottom;">
+
+            <img class="clickable" onclick="hamburger_menu_on()" src="assets/hamburger_white.png"
+                style="height:1.1em; vertical-align: text-bottom;">
+        </div>
+    </div>
+
+    <div class="hamburger-menu menu-transition" style="flex-direction: column;">
+        <div class="hover-dark"
+            style="height:30px; display: flex; justify-content: flex-end; padding-top: 10px; padding-bottom: 10px;  padding-left: 15%; padding-right: 15%; align-items: center;">
+            <img class="clickable" onclick="hamburger_menu_off()" src="assets/close_white.png"
+                style="height:1.1em; vertical-align: text-center;">
+        </div>
+        <a class="hover-dark about-box"
+            style="flex: 1; display: flex; padding-top: 20px; padding-bottom: 10px; padding-left: 15%; padding-right: 15%;"
+            href="#about" onclick="hamburger_menu_off()">
+            <b style="font-size: 20pt;">ABOUT</b>
+        </a>
+        <a class="hover-dark projects-box"
+            style="flex: 1; display: flex; padding-top: 20px; padding-bottom: 10px; padding-left: 15%; padding-right: 15%;"
+            href="/projects/projects.html">
+            <b style="font-size: 20pt;">PROJECTS</b>
+        </a>
+        <a class="hover-dark other-box"
+            style="flex: 1; display: flex; padding-top: 20px; padding-bottom: 10px; padding-left: 15%; padding-right: 15%;"
+            href="/miscellany/miscellany.html">
+            <b style="font-size: 20pt;">MISCELLANY</b>
+        </a>
+        <div class="hover-dark contact-box"
+            style="flex: 1; display: flex; padding-top: 20px; padding-bottom: 10px; padding-left: 15%; padding-right: 15%;">
+            <div style="flex: 1;">
+                <b style="font-size: 20pt;">CONTACT</b>
+            </div>
+            <div style="flex: 1; display: flex; justify-content: right; align-items: center;">
+                <div class="clickable" onclick="discordcopy()"
+                    style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                    <img src="assets/discord-logo.png" style="width:20%; border-radius: 10px; ">
+                    <span style="display:block; margin-top:10px; text-align: center;"> <b>Discord</b> citruz2 </span>
+                </div>
+                <div class="clickable" onclick="emailcopy()"
+                    style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                    <img src="assets/email-logo.png" style="width:20%; border-radius: 10px; ">
+                    <span style="display:block; margin-top:10px; text-align: center;"> <b>Gmail</b> nckim73 </span>
+                </div>
+            </div>
+        </div>
+        <div
+            style="display:flex; padding-top: 10px; padding-bottom: 10px; padding-left: 15%; padding-right: 15%; height: 30px; align-items: center;">
+            Made by me using p5.js
+        </div>
+    </div>
+
+    <div class="full-slide" id="home" style="padding-top: 5%; padding-bottom: 5%;">
+        <div class="container transition transition-done" style="display: flex; flex-direction:column; ">
+            <div
+                style="align-self: flex-end; margin: auto; text-align: center; justify-content: center; align-items: center;">
+                <div style="text-align: center;">
+                    <b class="title">CHARLIE KIM</b>
+                </div>
+                <div style="font-size: 20pt; text-align: center; margin-top:100px;">
+                    <a id='scroll_down' href="#about">Scroll Down</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="full-slide main" id="about">
+        <div class="bordered" style=" border-style: none none solid none;">
+            <h1> ABOUT ME</h1>
+        </div>
+        <div class="bordered about-container" style="flex: 1; display: flex; border-style: none none solid none;">
+            <div class="actual-about-container"
+                style="padding-top:20px; padding-right: 20px; padding-bottom: 20px; flex: 1; display: flex; flex-direction: column;">
+                <div>
+                    <h2> Hi! </h2>
+                    <p>I'm <b> Charlie Kim</b>, and I am an electrical
+                        engineering student at UIUC.</p>
+
+                    <p>I have a particular interest in FPGAs and hardware, and some of my hobbies include worldbuilding,
+                        astronomy, and linguistics.</p>
+                </div>
+
+                <div style="padding-top: 40px; align-self: center;">
+                    <nav>
+                        | <a class="hoverable" onclick="openInNewTab('https://github.com/CitruzSquared')">Github</a> |
+                        <a class="hoverable" onclick="openInNewTab('https://github.com/CitruzSquared')">Resume</a> |
+                    </nav>
+                </div>
+            </div>
+            <div class="bordered featured-container"
+                style="padding-top:20px; padding-left: 20px; padding-bottom: 20px; flex: 2; display: flex; flex-direction: column; border-style: none none none solid;">
+                <h2> Featured Projects</h2>
+                <div class="thumbnail-boxbox bottom-dotted">
+                    <div class="thumbnail-box clickable"
+                        onclick="openInNewTab('projects/descs/ray_tracer/ray_tracer.html')">
+                        <img class="thumbnail" src="projects/assets/ray_tracer.png">
+                        <div class="thumbnail-description">
+                            <p><b> FPGA Real Time Ray Tracer</b></p>
+                            <p>🥈 <i>2nd place in the ECE385 class of Fall 2026.</i></p>
+                            <p> A ray-tracing engine built to run on the Spartan 7 FPGA using
+                                SystemVerilog.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="thumbnail-boxbox bottom-dotted">
+                    <div class="thumbnail-box clickable"
+                        onclick="openInNewTab('https://citruzsquared.github.io/8bit-computer/')">
+                        <img class="thumbnail" src="projects/assets/8bit_computer.png">
+                        <div class="thumbnail-description">
+                            <p><b> Online 8-bit Computer</b></p>
+                            <p> A simple programmable 8-bit computer based on a custom reduced version of the the LC-3
+                                ISA.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="thumbnail-boxbox" style=" display:flex; justify-content: center;">
+                    <a class="hoverable" href="/projects/projects.html">See All Projects</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="various.js"></script>
+</body>
+
+</html>

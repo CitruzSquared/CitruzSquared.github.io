@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="Charlie Kim" />
+    <meta property="og:description" content="Charlie's Homepage" />
+    <link href="https://fonts.cdnfonts.com/css/sofia-pro?styles=17630, 17626" rel="stylesheet">
+    <title>Charlie | Shiru</title>
+    <link rel="stylesheet" href="../../../styles.css">
+    <style>
+        #minor {
+            scroll-margin-top: 100px;
+        }
+
+        @media screen and (max-width: 800px) {
+            .index-box {
+                display: none !important;
+            }
+
+            .projects-list {
+                padding-left: 0 !important;
+            }
+        }
+    </style>
+    <link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [["$", "$"], ["\\(", "\\)"]], displayMath: [["$$", "$$"], ["\\[", "\\]"]], processEscapes: true, ignoreClass: "tex2jax_ignore|dno"
+            },
+            chtml: {
+                scale: 0.95
+            },
+            svg: {
+                scale: 0.95
+            }
+        };
+    </script>
+    <script type="text/javascript" id="MathJax-script" async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+        </script>
+</head>
+
+<body style="background-color:#000000; color:#ffffff;">
+
+    <div class="navbar">
+        <div class="navbar-content" style="justify-content: space-between; align-items: center;">
+            <img class="clickable" onclick="window.location.href = '../../../index.html#home'"
+                src="../../../assets/icon_white.png" style="height:1.1em; vertical-align: text-bottom;">
+
+            <img class="clickable" onclick="hamburger_menu_on()" src="../../../assets/hamburger_white.png"
+                style="height:1.1em; vertical-align: text-bottom;">
+        </div>
+    </div>
+
+    <div class="hamburger-menu menu-transition" style="flex-direction: column;">
+        <div class="hover-dark"
+            style="height:30px; display: flex; justify-content: flex-end; padding-top: 10px; padding-bottom: 10px;  padding-left: 15%; padding-right: 15%; align-items: center;">
+            <img class="clickable" onclick="hamburger_menu_off()" src="../../../assets/close_white.png"
+                style="height:1.1em; vertical-align: text-center;">
+        </div>
+        <a class="hover-dark about-box"
+            style="flex: 1; display: flex; padding-top: 20px; padding-bottom: 10px; padding-left: 15%; padding-right: 15%;"
+            href="../../../index.html#about">
+            <b style=" font-size: 20pt;">ABOUT</b>
+        </a>
+        <a class="hover-dark projects-box"
+            style="flex: 1; display: flex; padding-top: 20px; padding-bottom: 10px; padding-left: 15%; padding-right: 15%;"
+            href="../../projects.html">
+            <b style=" font-size: 20pt;">PROJECTS</b>
+        </a>
+        <a class="hover-dark other-box"
+            style="flex: 1; display: flex; padding-top: 20px; padding-bottom: 10px; padding-left: 15%; padding-right: 15%;"
+            href="../../../miscellany/miscellany.html">
+            <b style="font-size: 20pt;">MISCELLANY</b>
+        </a>
+        <div class="hover-dark contact-box"
+            style="flex: 1; display: flex; padding-top: 20px; padding-bottom: 10px; padding-left: 15%; padding-right: 15%;">
+            <div style="flex: 1;">
+                <b style="font-size: 20pt;">CONTACT</b>
+            </div>
+            <div style="flex: 1; display: flex; justify-content: right; align-items: center;">
+                <div class="clickable" onclick="discordcopy()"
+                    style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                    <img src="../../../assets/discord-logo.png" style="width:20%; border-radius: 10px; ">
+                    <span style="display:block; margin-top:10px; text-align: center;"> <b>Discord</b> citruz2 </span>
+                </div>
+                <div class="clickable" onclick="emailcopy()"
+                    style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                    <img src="../../../assets/email-logo.png" style="width:20%; border-radius: 10px; ">
+                    <span style="display:block; margin-top:10px; text-align: center;"> <b>Gmail</b> nckim73 </span>
+                </div>
+            </div>
+        </div>
+        <div
+            style="display:flex; padding-top: 10px; padding-bottom: 10px; padding-left: 15%; padding-right: 15%; height: 30px; align-items: center;">
+            Made by me using p5.js
+        </div>
+    </div>
+    <div class="banner">
+        <img class="banner" src="assets/ray_tracer.png">
+    </div>
+    <div class="full-slide main" id="home">
+
+        <div class="back-arrow clickable" onclick="window.location.href = '../../projects.html#home'">
+            <img src="../../../assets/back_black.png" style="height:1.1em; vertical-align: text-bottom; width:1.1em">
+            Back to Projects
+        </div>
+
+        <div class=" bordered" style=" border-style: none none solid none;">
+            <h1>FPGA Real Time Ray Tracer</h1>
+        </div>
+        <p class="date"> December 11, 2026</p>
+        <p>🥈 Came 2nd place in the ECE385 class of Fall 2026.</p>
+        <div class="image-grid">
+            <img src="assets/ray_tracer.png">
+            <img src="assets/ray_tracer_2.png">
+        </div>
+        <p class="caption"> Images rendered using my custom design on the FPGA. </p>
+        <p> For my <i>Digital Systems Laboratory</i> final project, I implemented a real time ray tracer on the Urbana
+            Board. The ray tracer is capable of drawing a checkerboard square plane and up to eight
+            spheres. The spheres can be any one of four different material properties, and the whole design displays at
+            640x480 resolution with RGB888 color. It can render at a framerate of up to 325 FPS while also employing a
+            fully custom built triple buffering system in DDR3 memory to ensure smooth display with no screen tearing.
+        </p>
+        <h2 class="section"> Materials </h2>
+        <p>The ray tracer is capable of rendering four material types as shown in the following figure.
+        </p>
+        <div class="image-grid">
+            <img src="assets/materials.png">
+        </div>
+        <p class="caption"> Red and blue spheres of different materials. <br>
+            From left to right: matte, mirror, glossy, and glass.
+        </p>
+        <p>The materials can be distinguished by their appearance. Matte materials look flat and are shaded according to
+            Lambert’s cosine law. Mirror materials look metallic and perfectly reflect their surroundings tinted to
+            their material color. Glossy materials are similar to matte materials but they have a specular highlight.
+            Glass materials also have a specular highlight but are see-through and are refractive. This means that glass
+            spheres act like a big lens or magnifying glass. The color of glass objects is dependent on the refracted
+            distance through the glass; the longer the distance (i.e. the thicker the glass), the more tinted the color.
+        </p>
+        <div class="image-grid">
+            <img src="assets/glass_tint.png">
+        </div>
+        <p class="caption"> Two pure red glass $\operatorname{rgb}(1, 0, 0)$ spheres of differing radii. <br>
+            Note the larger (and therefore thicker) one is more strongly tinted. <br>
+            Also note the refraction causes the scene behind the spheres to appear flipped upside down.
+        </p>
+        <p> Shadows can only be cast on matte or glossy objects. In addition, a shadow cast on a glossy object obstructs
+            the specular highlight. The material of the checkerboard ground plane is always matte.
+        </p>
+        <h2 class="section"> Lighting </h2>
+        <p>The light is a directional light, meaning the light source is considered to be an infinite distance away from
+            the scene. There is also a persistent ambient light in the scene for more realistic lighting. Both the
+            directional light color and ambient light color can be configured by the user.
+        </p>
+        <p>The sun visible in the scene is a circle drawn in the sky of a certain radius in the direction of the light
+            (default radius is 0.05 radians, but this is configurable through the software). It is to be noted that the
+            sun color and sky color are separate from the light color and can be configured by the user as well (through
+            modifying the software code), though for a realistic looking scene they should be configured to be similar.
+            Specular highlights are colored the color of the sun, not the color of the light.</p>
+        <div class="image-grid">
+            <img src="assets/colored_light.png">
+        </div>
+        <p class="caption"> A scene with pure red $\operatorname{rgb}(1, 0, 0)$ direct light and pure blue
+            $\operatorname{rgb}(0, 0, 1)$ ambient light. <br>
+            Note the red illumination, blue shadows and the lack of any green in the frame.
+        </p>
+        <h2 class="section">The Top Level Design</h2>
+        <p>The ray tracer hardware itself is implemented through an AXI4-Lite slave IP. It receives scene data (e.g. the
+            color of the lighting, material and position of the spheres, e.t.c.) from the MicroBlaze processor, which
+            does the job of parsing user input through the keyboard (done through C software). The HDMI signal is output
+            directly by the ray tracer IP, which also has to do the job of managing the DDR3 framebuffer system. The
+            DDR3 MIG is not connected to the system by AXI; the native user interface is used instead. This allows
+            direct control of the DDR3 memory (which is only used for the framebuffers) by the ray tracer IP. The RAM of
+            the MicroBlaze processor is stored in BRAM.</p>
+        <div class="image-grid">
+            <img src="assets/block_diagram.png">
+        </div>
+        <p>The general ray tracing datapath is shown in the following figure. Rays are created at the start of the ray
+            tracing pipeline by scanning across the screen pixel by pixel. The rays are then checked for intersections,
+            get modified, and a new ray is produced which loops back around to the top of the ray tracing pipeline until
+            the ray is considered complete. This completed ray is then converted to RGB888 and sent to the DDR3 memory
+            subsystem, where it is stored into the framebuffers.
+        </p>
+        <div class="image-grid">
+            <img src="assets/ip_block_design.png">
+        </div>
+        <p>Meanwhile, the VGA controller scans across the monitor screen and produces X and Y coordinates to be
+            displayed. The DDR3 memory subsystem then provides the RGB888 color from the framebuffer to be displayed to
+            the screen.
+        </p>
+        <h2 class="section">The Ray State Machine</h2>
+        <p>A lightweight ray tracing algorithm had to be devised in order to achieve real time ray tracing on the FPGA.
+            A major design choice was that each pixel would have a deterministic ray path; there would be no monte carlo
+            path tracing or ray splitting. In other words, every interaction a ray has with the scene destroys that ray
+            and spawns only one new ray. Because of this, some optical effects such as Fresnel reflection on the surface
+            of glass had to be sacrificed. However, this led to significant simplification of the ray tracing logic. In
+            addition to this, an additional constraint that no sphere would intersect with a glass sphere was added to
+            simplify the logic further.</p>
+        <p>Because each ray gets consumed at every interaction and spawns only one new ray, each ray can be viewed as a
+            finite state machine. Each ray carries a state, called its ray type. The entire ray tracing pipeline exists
+            solely to advance each ray to its next state. Once the ray is deemed complete, it exits the pipeline. The
+            state changes based on the ray’s current state and the material the ray collides with as follows:</p>
+        <ol>
+            <li><u>Matte material</u></li>
+            <p>When a ray hits a matte material, the ray color and the diffuse lighting (Lambertian factor and ambient
+                contribution) is calculated and a shadow ray pointed at the sun is cast. </p>
+            <li><u>Mirror material</u></li>
+            <p>When a ray hits a mirror material, the ray color is calculated and a reflected ray is cast. The
+                reflection
+                is perfectly specular (i.e. the reflected angle is equal to the incident angle).</p>
+            <li><u>Glossy material</u></li>
+            <p>Glossy materials are equivalent to matte materials except for the fact that the specular highlight is
+                calculated in addition to the diffuse lighting. A shadow ray is cast and the specular highlight is
+                ignored
+                if the path to the light source is obstructed (i.e. the particular pixel is in shadow).</p>
+            <li><u>Glass material</u></li>
+            <p>When a ray hits a glass material, first whether or not the glass was hit from the outside or inside is
+                calculated. If the glass was hit from the inside, the ray color is calculated depending on the
+                exponential
+                absorption of the glass and a refracted ray is cast. If the glass was hit from the outside, the specular
+                highlight is calculated and a refracted ray is cast. The index of refraction of the glass material is
+                always
+                3/2.</p>
+        </ol>
+        <p>The state is encoded in four states as well as a completion flag. The four states are PRIMARY, NON_PRIMARY,
+            IN_GLASS, and SHADOW. An additional state variable called bounce count is needed to count the amount of
+            “bounces” a ray has gone through. Exiting glass is not counted as a bounce for the purposes of more
+            efficient use of hardware. The state transition diagram is shown below:
+        </p>
+        <div class="image-grid">
+            <img src="assets/ray_state_transition.png">
+        </div>
+        <p>Any ray that is not marked as COMPLETE by the end of the pipeline is recycled through the same pipeline. This
+            way, only one pipeline is needed to process every ray. This, while decreasing speed, conserves massive
+            amounts of resources. To avoid conflict between new pixels and old recycled rays, a ray arbiter is needed at
+            the beginning of the main pipeline.
+        </p>
+        <h2 class="section">Next Color and Next Ray Calculation</h2>
+        <p>Each ray carries four different kinds of color information. </p>
+        <ol>
+            <li>color_rgb: The main color. Blended multiplicatively as the ray hits more and more objects.</li>
+            <li>shading_factor_rgb: Diffuse (Lambertian) shading of the last hit matte or glossy object. This is used in
+                shadow rays.</li>
+            <li>accum_rgb: Accumulated specular highlight color. Blended additively as the ray hits more and more
+                objects.</li>
+            <li>pending_spec_rgb: Pending specular highlight color. This is needed to obstruct the specular highlight if
+                the
+                object was determined to be in shadow.</li>
+        </ol>
+        <p>The mathematical description of the different color and ray direction calculations at the ray state
+            transition are given here. The notation used is as follows.</p>
+        <table>
+            <tr>
+                <td>$\mathbf{D}$</td>
+                <td>Incident ray direction (unit vector)</td>
+                <td> </td>
+                <td>$\mathbf{C}$</td>
+                <td>color_rgb</td>
+            </tr>
+            <tr>
+                <td>$\mathbf{N}$</td>
+                <td>Surface normal direction (unit vector)</td>
+                <td> </td>
+                <td>$\mathbf{A}$</td>
+                <td>accum_rgb</td>
+            </tr>
+            <tr>
+                <td>$\mathbf{L}$</td>
+                <td>Light direction (unit vector)</td>
+                <td> </td>
+                <td>$\mathbf{S}$</td>
+                <td>pending_spec_rgb</td>
+            </tr>
+            <tr>
+                <td>$\mathbf{R}$</td>
+                <td>Reflected ray direction (unit vector)</td>
+                <td> </td>
+                <td>$\mathbf{F}$</td>
+                <td>shading_factor_rgb</td>
+            </tr>
+            <tr>
+                <td>$\mathbf{T}$</td>
+                <td>Refracted ray direction (unit vector)</td>
+                <td> </td>
+                <td>$\mathbf{C}_m$</td>
+                <td>Surface material color</td>
+            </tr>
+            <tr>
+                <td> </td>
+                <td> </td>
+                <td> </td>
+                <td>$\mathbf{C}_{a0}$</td>
+                <td>Ambient lighting color</td>
+            </tr>
+            <tr>
+                <td> $S$ </td>
+                <td> Cosine of the angular size of the Sun</td>
+                <td> </td>
+                <td>$\mathbf{C}_{l0}$</td>
+                <td>Direct lighting color</td>
+            </tr>
+            <tr>
+                <td> $A$ </td>
+                <td> Ambient light strength</td>
+                <td> </td>
+                <td> </td>
+                <td> </td>
+            </tr>
+            <tr>
+                <td> $t$ </td>
+                <td> Distance through glass</td>
+                <td> </td>
+                <td> $*$ </td>
+                <td> Component-wise multiplication</td>
+            </tr>
+        </table>
+        <p>In addition, define</p>
+        $$
+        \mathbf{C}_a = A \mathbf{C}_{a0} \qquad \text{and} \qquad \mathbf{C}_l = (1 - A) \mathbf{C}_{l0}
+        $$
+        <p>These are the correctly weighted ambient and direct lighting colors. Also, let $\operatorname{clamp}(x)$ be a
+            function that
+            clamps a value $x$ to the range $[0, 1]$. This will be omitted for color addition even though all addition
+            of
+            colors should be clamped to the range $[0, 1]$.
+        </p>
+        <p>When a primary ray is generated, the colors are initialized to</p>
+        $$
+        \mathbf{C} = (1, 1, 1) \qquad \mathbf{A} = (0, 0, 0) \qquad \mathbf{S} = (0, 0, 0) \qquad \mathbf{F} = (0, 0,
+        0).
+        $$
+        <p>Additionally, at the end of each interaction with the scene, a multiplier $\mathbf{M}$ is chosen and the ray
+            color $\mathbf{C}$ is
+            multiplied with it. Consequently, after $n$ interactions,
+        </p>
+        $$
+        \mathbf{C}_n = \mathbf{M}_0 * \mathbf{M}_1 * \mathbf{M}_2 * \cdots * \mathbf{M}_{n-1}
+        $$
+        <p>Specular highlights are however additive and calculated separately until the very end.</p>
+
+        <ol>
+            <li><u>Missed Rays</u></li>
+            <p>If a ray misses the scene,</p>
+            $$
+            \mathbf{M} = \mathbf{C}_m.
+            $$
+            <p>Where $\mathbf{C}_m$ here is the color of the sky environment. This is explained in the next section.</p>
+
+            <li><u>Diffuse (Lambertian) Shading for Matte or Glossy Objects</u></li>
+            <p>If a non-shadow ray hit a matte or glossy object, set</p>
+            $$
+            \mathbf{M} = \mathbf{C}_m.
+            $$
+            <p>Then calculate</p>
+            $$
+            f = \operatorname{clamp}(\mathbf{D} \cdot \mathbf{N})\qquad \text{and} \qquad \mathbf{F} = \mathbf{C}_a + f
+            \mathbf{C}_l
+            $$
+            <p>and launch the shadow ray with ray direction $\mathbf{L}$.</p>
+
+            <li><u>Mirror Objects</u></li>
+            <p>If a non-ray hit a mirror object,</p>
+            $$
+            \mathbf{M} = \mathbf{C}_m
+            $$
+            <p>and calculate</p>
+            $$
+            \mathbf{R} = \mathbf{D} - 2 (\mathbf{D} \cdot \mathbf{N}) \mathbf{N}
+            $$
+            <p>and launch a reflected ray with direction $\mathbf{R}$.</p>
+
+            <li><u>Specular Highlights</u></li>
+            <p>If a non-shadow ray hits a glossy or glass object (from the outside), a specular highlight is calculated.
+                Let</p>
+            $$
+            \begin{aligned}
+            x &= \mathbf{R} \cdot \mathbf{L} \\
+            &= \mathbf{D} \cdot \mathbf{L} - 2 (\mathbf{D} \cdot \mathbf{N}) (\mathbf{L} \cdot \mathbf{N}).
+            \end{aligned}
+            $$
+            <p>Now calculate</p>
+            $$
+            f_s = \operatorname{clamp}(32 (x - S) + 1)
+            $$
+            <p>and</p>
+            $$
+            \mathbf{C}_{\text{spec}} = f_s (\mathbf{C} * \mathbf{C}_\text{sun}).
+            $$
+            <p> Where $\mathbf{C}$ here is the original ray color before being multiplied by $\mathbf{M}$. For glass
+                objects this immediately gets added to $\mathbf{A}$:</p>
+            $$
+            \mathbf{A} = \mathbf{A} + \mathbf{C}_\text{spec}.
+            $$
+            <p>For glossy objects, the result is stored as pending until the shadow ray returns.</p>
+            $$
+            \mathbf{S} = \mathbf{C}_\text{spec}.
+            $$
+
+            <li><u>Shadow Calculation</u></li>
+            <p>For shadow rays,</p>
+            $$
+            \mathbf{M} =
+            \begin{cases}
+            \mathbf{C}_a & \text{if shadow ray hit something} \\
+            \mathbf{F} & \text{if shadow ray missed the scene}.
+            \end{cases}
+            $$
+            <p>In addition, the pending specular highlight is added:</p>
+            $$
+            \mathbf{A} =
+            \begin{cases}
+            \mathbf{A} \text{ (do nothing)} & \text{if shadow ray hit something} \\
+            \mathbf{A} + \mathbf{S} & \text{if shadow ray missed the scene}.
+            \end{cases}
+            $$
+
+            <li><u>Glass Material</u></li>
+            <p>If glass was hit and the ray type was not shadow or IN_GLASS (i.e. entering glass), let $\eta = 2/3$. If
+                the ray type is IN_GLASS (i.e. exiting glass), let $\eta = 3/2$. Calculate</p>
+            $$
+            \begin{gathered}
+            c = -(\mathbf{D} \cdot \mathbf{N}) \\
+            k = 1 - \eta^2 (1 - c^2) \\
+            q = \eta c - \sqrt{k}.
+            \end{gathered}
+            $$
+            <p>$\eta$ and $\eta^2$ are hardwired in the code. The refracted direction is</p>
+            $$
+            \mathbf{T} = \eta \mathbf{D} + q \mathbf{N}.
+            $$
+            <p>Only when exiting glass is the multiplier $\mathbf{M}$ computed. The absorption of colors by glass is
+                modeled with
+                $\exp()$ as follows:</p>
+            $$
+            \begin{gathered}
+            \mathbf{C}_\text{absorb} = (1, 1, 1) - \mathbf{C}_m\\
+            \mathbf{M} = \exp(- 2.5 m \mathbf{C}_\text{absorb})
+            \end{gathered}
+            $$
+            <p>where $2.5$ is an arbitrarily chosen hardcoded value and the exponentiation is done componentwise. When
+                entering glass, $\mathbf{M}$ is simply $(1, 1, 1)$. Finally, a ray is launched with direction
+                $\mathbf{T}$.
+            </p>
+
+            <li><u>Final Color</u></li>
+            <p>Once a ray is marked as complete, the outputted color is calculated as</p>
+            $$
+            \mathbf{C}_\text{complete} = \mathbf{C} + \mathbf{A}.
+            $$
+
+            <li><u>Gamma Correction</u></li>
+            <p>The completed ray color goes through a final gamma correction step. Define $\operatorname{\Gamma}(x)$ as
+            </p>
+            $$
+            \operatorname{\Gamma}(x) =
+            \begin{cases}
+            12.92 x & \text{if } x \leq 0.031308 \\
+            1.055 x^{1/2.4} - 0.055 & \text{if } x > 0.031308.
+            \end{cases}
+            $$
+            <p>The final outputted RGB888 color is</p>
+            $$
+            \mathbf{C}_\text{RGB888} = \operatorname{round}(255 \operatorname{\Gamma}(\mathbf{C}_\text{complete})).
+            $$
+        </ol>
+
+        <h2 class="section"> Intersection, Surface Normal and Material Color Calculation</h2>
+        <p>To calculate the next state and color however, the surface normal and the color of the object the ray hit
+            must be found. Given a ray with origin $\mathbf{O}$ and normalized direction $\mathbf{D}$, the ray tracer
+            needs to find the
+            parameter $t$ such that the point $\mathbf{P}$</p>
+        $$
+        \mathbf{P} = \mathbf{O} + t \mathbf{D}
+        $$
+        <p>is where this ray intersects with the scene. In addition, a value $\epsilon$ of $1/1024$ was chosen as the
+            minimum intersection distance. $t$ values less than ε are not considered valid. This is done to avoid
+            unwanted self-intersections.
+        </p>
+
+        <ol>
+            <li><u>Ray-Plane Intersection</u></li>
+            <p>Because $\mathbf{D}$ is already normalized and the ground plane is just the $z = 0$ plane, ray-plane
+                intersection is simply</p>
+            $$
+            t = O_z / D_z.
+            $$
+            <p>The point $\mathbf{P}$ is calculated, and if $P_x$ and $P_y$ are within the bounds of the ground plane
+                square, the intersection is deemed valid. Furthermore, if $D_z$ is positive, the intersection check is
+                ignored. I.e. only intersections with the top of the plane are deemed valid.</p>
+            <p> The normal vector of the ground plane is always </p>
+            $$
+            \mathbf{N} = (0, 0, 1).
+            $$
+
+            <li><u>Ray-Sphere Intersection</u></li>
+            <p> Let the sphere have radius $r$ and center $\mathbf{C}$. There are two intersection points $\mathbf{P}_1$
+                and $\mathbf{P}_2$. </p>
+            <div class="image-grid">
+                <img src="assets/ray_sphere_intersection.png">
+            </div>
+            <p> A division-less algorithm that involves finding the half chord length $h$ was implemented. Denoting $q =
+                |\mathbf{OA}|$, $t$ is given by
+                $$
+                t_1 = q - h \qquad \text{and}\qquad t_2 = q + h.
+                $$
+                If the ray type is not IN_GLASS, $t_1$ is chosen as the intersection point. If the ray type is IN_GLASS,
+                $t_2$ is chosen. This means that spheres will be rendered invisible if the camera is inside them, and
+                this is by design.
+            </p>
+            <p>The point of intersection is calculated with</p>
+            $$
+            \mathbf{P} = \mathbf{O} + t \mathbf{D}
+            $$
+            <p>where $t$ is either $t_1$ or $t_2$ depending on the value chosen. The normal vector is then</p>
+            $$
+            \mathbf{N} = (\mathbf{P} - \mathbf{C}) / r.
+            $$
+            <p>However, the normal vector must be reversed when refracting out of glass in order for the refraction
+                formula
+                to work. Therefore if the ray type is IN_GLASS, the normal vector is inverted.
+                All nine intersection checks (one ray-plane intersection, eight ray-sphere intersections) are done in
+                parallel. Once all t values and intersection validities have been calculated, the closest intersection
+                point
+                is found by comparing the $t$ value of all 9 intersection points. Only after this step is</p>
+            $$
+            \mathbf{P} = \mathbf{O} + t \mathbf{D}
+            $$
+            <p>calculated to find the exact point and the normal vector calculated.</p>
+
+            <li><u>Material Color Calculation</u></li>
+            <p>If the closest intersection is a sphere, the material color of the sphere is chosen as $\mathbf{C}_m$.
+                However, other cases are more complex. If the ray hit the ground plane, $P_x$ and $P_y$ are compared to
+                make the checkerboard pattern. </p>
+            <p>The environment color is more complex. The sky color is calculated as a linear gradient between the
+                specified horizon sky color and the zenith sky color:</p>
+            $$
+            \mathbf{C}_\text{sky} = \mathbf{C}_\text{horizon} + \operatorname{clamp}(D_z) (\mathbf{C}_\text{zenith} -
+            \mathbf{C}_\text{horizon}).
+            $$
+            <p>In addition, if </p>
+            $$
+            \mathbf{D} \cdot \mathbf{L} > S
+            $$
+            <p>then the color must be set to the color of the sun. Therefore the final environment color is</p>
+            $$
+            \mathbf{C}_m =
+            \begin{cases}
+            \mathbf{C}_\text{sky} & \text{if } \mathbf{D} \cdot \mathbf{L} \leq S\\
+            \mathbf{C}_\text{sun} & \text{if } \mathbf{D} \cdot \mathbf{L} > S.
+            \end{cases}
+            $$
+        </ol>
+
+        <h2 class="section"> The Ray Tracing Pipeline</h2>
+        <p>The entire ray tracing algorithm described above is implemented in the ray tracing pipeline. The pipeline is
+            designed to be able to process 1 ray per clock cycle to achieve maximum throughput. Although the pipeline is
+            62 clock cycles long, because most rays end up recirculating through the pipeline again, each ray usually
+            takes over 100 cycles to be marked as complete. Because the pipeline is essentially always full and works at
+            a frequency of 100 MHz, the ray tracer is capable of calculating 900 million ray-object intersections per
+            second. </p>
+        <div class="image-grid">
+            <img src="assets/pipeline.png">
+        </div>
+        <p class="caption"> The full ray-tracing pipeline implemented on the FPGA hardware.</p>
+
+        <h2 class="section">The DDR3 Memory Subsystem </h2>
+        <p>Because the finished RGB888 values are in general not in pixel order, they cannot simply be outputted to the
+            screen and a framebuffer is needed. However, because a 640x480 framebuffer containing RGB888 data does not
+            fit inside the FPGA BRAM, external DDR3 memory had to be used. The DDR3 subsystem is a fully custom
+            framebuffer management system that exists to arbitrate this process.</p>
+        <div class="image-grid">
+            <img src="assets/ddr3_subsystem.png">
+        </div>
+        <p class="caption"> A simplified diagram of the DDR3 Memory Subsystem.</p>
+        <p>Even though each pixel only needs 24 bits of data, to make DDR3 addressing, reading and writing easier, each
+            pixel in the DDR3 framebuffer is padded with 8 empty unused bits to make each pixel four bytes wide</p>
+        <p>Under this system, one framebuffer needs 1,228,800 bytes to store the whole frame. For convenience of
+            addressing and because DDR3 memory is not in shortage, one framebuffer is given 2 MiB of space ($2^{20}$
+            word addresses as each word is 16 bits).</p>
+        <p>There are three DDR3 framebuffers in total. This is done to avoid any loss of smoothness such as screen
+            tearing or sudden drops in framerate. The addresses are:</p>
+        <ol>
+            <li>Framebuffer A: starts at DDR3 word address 0x0000000.</li>
+            <li>Framebuffer B: starts at DDR3 word address 0x0100000.</li>
+            <li>Framebuffer C: starts at DDR3 word address 0x0200000.</li>
+        </ol>
+        <p>These framebuffers rotate their roles and are essentially state machines. They each have four possible
+            states: FREE, WRITING, READY, or DISPLAYING. Only one framebuffer may be WRITING or DISPLAYING at a time. A
+            FREE framebuffer is one that is either empty or full of old (garbage) data. The WRITING framebuffer is the
+            one pixels are currently being put into. A READY framebuffer is one that is full of new data and is ready
+            for display. The DISPLAYING framebuffer is the one pixels are currently being read out from. When the VGA
+            scanout reaches a new frame, the old DISPLAYING buffer becomes FREE and a READY buffer is chosen for
+            display. When the ray tracing pipeline reaches a new frame, the old WRITING buffer is marked READY and any
+            old READY tiles are marked FREE. Then, a FREE tile is chosen to be the new WRITING buffer.</p>
+        <p>If there are no READY frames available by the time the display has finished for a framebuffer, the same
+            framebuffer is selected for DISPLAYING again. This has the effect of lowering the FPS of the video output.
+            However, the benefit of a triple buffer system is that FPS drops don’t have to be at integer divisors of the
+            monitor refresh rate, any FPS is possible.
+        </p>
+        <p>The system still needs to store some data in BRAM before and after sending or retrieving from the DDR3
+            framebuffer, and this is done on the unit of tiles. A tile is 640 pixels by 8 pixels, and so at VGA
+            resolution there are 60 tiles per frame. Each tile buffer in BRAM is 48 bits wide and 2560 words deep to
+            facilitate reads and writes to DDR3; because DDR3 bursts are 128 bits wide, every read or write from the
+            DDR3 can move 4 pixels at a time, but because a burst of DDR3 data consists of two beats, each beat must
+            move two pixels. Therefore it is beneficial to store 2 pixels of data per word of BRAM, and to conserve BRAM
+            space, the data inside BRAM is unpadded. The padding happens only when the BRAM needs to be read out into
+            DDR3.</p>
+        <p> The submodules of the DDR3 subsystem are briefly described here. All of them are state machines with
+            multiple complicated functions.</p>
+        <ol>
+            <li><u>Tile Buffer Manager</u></li>
+            <p>The main function of this module is to order the incoming rays. This is done by keeping four "write tile
+                buffers" in rotation. By having four tile buffers, new pixels can be accepted even when data is being
+                drained to DDR3, thus increasing operating speed. The Tile Buffer Manager must send notifications
+                ("tile done" notifications) to the Write Engine that that specific tile is ready for sending to DDR3.
+            </p>
+            <li><u>DDR3 Write Engine</u></li>
+            <p>The job of the Write Engine is to receive "tile done" notifications from the Tile Buffer Manager and to
+                drain the corresponding buffer. The Write Engine must also send out "frame complete" and “new frame”
+                notifications to the Framebuffer Manager (detailed later) to indicate that framebuffers must be swapped.
+            </p>
+            <li><u>VGA Buffer Manager</u></li>
+            <p>The VGA Buffer Manager keeps two tile buffers that keep swapping. One of the two tile buffers is known as
+                the front tile, and this is the buffer that gets read out to the monitor. The other buffer is the back
+                tile. When the VGA scanout reaches the end of the front tile, the front tile and back tile get swapped.
+                When the swap occurs, the VGA Buffer Manager sends out a "prefetch needed" notification to the Read
+                Engine.</p>
+            <li><u>DDR3 Read Engine</u></li>
+            <p>The Read Engine must issue read commands to the DDR3 Arbiter upon receiving the "prefetch needed"
+                notification. Also, the Read Engine must send new frame notifications to the Framebuffer Manager to
+                indicate that framebuffers should be swapped.</p>
+            <li><u>DDR3 Arbiter</u></li>
+            <p>Because the DDR3 only has one port, the Write Engine and Read Engine cannot be active at the same time.
+                Furthermore, because VGA underrun must be avoided at all costs, the Read Engine should always take
+                priority over the Write Engine. The DDR3 Arbiter performs this job.
+            </p>
+            <p>The DDR3 Arbiter is usually allowing the Write Engine full access to the MIG, passing its commands
+                straight on. However, when the Read Engine needs to prefetch a tile for the VGA Buffer Manager, the
+                Write Engine must be paused and access needs to be granted to the Read Engine instead.
+            </p>
+            <li><u>Framebuffer Manager</u></li>
+            <p>The Framebuffer Manager keeps in track of the states of the three framebuffers in DDR3 and outputs the
+                current WRITING framebuffer ID and DISPLAYING framebuffer ID. It receives new frame notifications from
+                both the Write Engine and the Read Engine to swap the framebuffers as described earlier.
+            </p>
+        </ol>
+
+        <h2 class="section">Performance Results</h2>
+        <p>The pipelined design of the ray tracer allows for impressively high framerates. The pipeline throughput was
+            measured by constructing scenes where the every pixel on the screen had to go through a certain number of
+            pipeline passes before completion:</p>
+        <ol>
+            <li>Every pixel misses the scene (PRIMARY → COMPLETE; 1 pass)</li>
+            <li>Every pixel hits a matte object (PRIMARY → SHADOW → COMPLETE; 2 passes)</li>
+            <li>Every pixel hits a mirror object then a matte object (PRIMARY → NON_PRIMARY → SHADOW → COMPLETE; 3
+                passes)</li>
+            <li>Every pixel hits a glass object then a matte object (PRIMARY → IN_GLASS → NON_PRIMARY → SHADOW →
+                COMPLETE; 4 passes)</li>
+        </ol>
+        <p>If the pipeline was working at 100% efficiency, we would expect the rendering FPS to be</p>
+        $$
+        \text{FPS} = \text{(Clock Cycles per Second)} / \text{(Screen Resolution)} / \text{(Number of Pipeline Passes)}.
+        $$
+        <p>At 100 MHz and 640 by 480 resolution, this comes out to FPS values of 325.5, 162.8, 108.5, and 81.4 for each
+            of the scenes.
+        </p>
+        <div class="image-grid">
+            <img src="assets/fps_0.png">
+            <img src="assets/fps_1.png">
+            <img src="assets/fps_2.png">
+            <img src="assets/fps_3.png">
+        </div>
+        <p class="caption">The various constructed scenes. Left to right, top to bottom.</p>
+        <p>The measured rendering FPS was</p>
+        <ol>
+            <li>326 FPS</li>
+            <li>163 FPS</li>
+            <li>109 FPS</li>
+            <li>81 FPS</li>
+        </ol>
+        <p>which lines up perfectly with the calculated values above, to quantization error. Therefore, we can speculate
+            that the pipeline is 100% full and being used perfectly efficiently in almost all cases. This means that the
+            pipeline is processing one ray per clock cycle as designed.
+        </p>
+        <p> Utilization of the FPGA is shown here.</p>
+        <div class="image-grid">
+            <img src="assets/utilization.png">
+        </div>
+        <p> Additionally, the power usage was 1.8 Watts.</p>
+        <h2 class="section">Conclusion</h2>
+        <p>The FPGA is definitely capable of rendering ray traced scenes in real time at incredibly high framerates,
+            though it is quite resource intensive. I would like to implement Monte-Carlo Path Tracing or true physically
+            based atmospheric rendering if I were to develop this further.
+        </p>
+    </div>
+
+
+    <script src="../../various.js"></script>
+</body>
+
+</html>
