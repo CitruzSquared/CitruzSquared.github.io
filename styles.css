@@ -4,7 +4,6 @@ html {
 }
 
 body {
-    max-width: 100%;
     padding: 0;
     margin: 0;
     overflow-x: hidden;
@@ -12,6 +11,7 @@ body {
     font-family: 'Sofia Pro', sans-serif;
     font-size: 13pt;
     user-select: none;
+    max-width: 100%;
 }
 
 div.main {
@@ -342,6 +342,15 @@ td {
 mjx-container[display="true"] {
     margin: 0 !important;
     padding-bottom: 10px !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+    max-width: 100%;
+}
+
+.MathJax_Display {
+    overflow-x: auto;
+    overflow-y: hidden;
+    max-width: 100%;
 }
 
 .gallery {
@@ -394,7 +403,7 @@ div.gallery-box:hover {
 
 @media screen and (max-width: 800px) {
     div.navbar-content {
-        width: 100% !important;
+        width: 95% !important;
     }
 
     div.navbar {
