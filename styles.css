@@ -401,6 +401,12 @@ div.gallery-box:hover {
     scale: 1.02;
 }
 
+@media (max-width: 1200px) {
+    .gallery {
+        grid-template-columns: repeat(2, 250px);
+    }
+}
+
 @media screen and (max-width: 800px) {
     div.navbar-content {
         width: 95% !important;
@@ -446,5 +452,10 @@ div.gallery-box:hover {
     div.image-grid:has(img:nth-child(4):last-child) {
         width: 80% !important;
         grid-template-columns: 1fr !important;
+    }
+
+    .gallery {
+        grid-template-columns: 250px !important;
+        justify-content: center !important;
     }
 }
